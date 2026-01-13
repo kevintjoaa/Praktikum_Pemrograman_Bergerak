@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ganti parent ke Theme.AppCompat atau Theme.MaterialComponents -->
+    <style name="Theme.Modul_4" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>
